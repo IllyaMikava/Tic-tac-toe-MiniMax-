@@ -1,0 +1,7 @@
+# Ignore compiled binaries
+*.exe
+*.o
+*.out
+
+# Ignore editor files
+*.swp
