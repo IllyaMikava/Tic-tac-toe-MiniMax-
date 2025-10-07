@@ -1,7 +1,23 @@
+# -----------------------------
 # Ignore compiled binaries
-*.exe
-*.o
-*.out
+# -----------------------------
+*.exe        # Windows executables
+*.out        # Unix/Linux executables
+*.o          # Object files
+# Ignore compiled binaries
+*tictactoe
+*tictactoe.exe
 
-# Ignore editor files
-*.swp
+
+# -----------------------------
+# Ignore editor/IDE files
+# -----------------------------
+*.swp        # Vim swap files
+*.tmp        # Temporary files
+*.bak        # Backup files
+
+# -----------------------------
+# Ignore system files
+# -----------------------------
+.DS_Store    # macOS Finder metadata
+Thumbs.db    # Windows Explorer metadata
